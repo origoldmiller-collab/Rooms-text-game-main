@@ -1,6 +1,6 @@
 let arrOfRooms = [];
 let curentRoom;
-//let arrOfBaseActions = [new Word("look around", curentRoom.lookAround()), new Word("investiagte", curentRoom.lookAround())];
+let arrOfBaseActions = [] //[new Word("look around", curentRoom.lookAround()), new Word("investiagte", curentRoom.lookAround())];
 
 document.getElementById("tester").addEventListener("click", reset);
 document.getElementById("response").addEventListener("change", InterpResponse)
@@ -28,13 +28,13 @@ function reset(){
 class Word{
     constructor(tag, funct){
         this.tag = tag
-        this.functionGoTo = funct
+        this.functionGoTo = eval(funct)
     }
 }
 
 class Room{
     constructor(){
-        this.arrOfActions = [new Word("inspect", this.lookAround())]
+        this.arrOfActions = [new Word("inspect", "curentRoom.lookAround()")]
         this.objIn = []
         this.furnIn = []
         this.northDorTru = true;
