@@ -1,7 +1,7 @@
 class Room{
     constructor(){
         this.name = "Room_Blank"
-        this.arrOfActions = []
+        this.arrOfActions = arrOfBaseActions
         this.objIn = []
         this.furnIn = []
         this.northDorTru = true;
@@ -23,10 +23,13 @@ class Room{
         this.description = "You enter an empty room stave the wood facade wallpaper and linolium flooring a single light bulb hangs fromt the ceiling. Four doors lead to exits from this room on for each of the cardenail directions." 
     }
     lookAround(){
-        console.log("there seems to be nothing of importaince in here");
+       print("there seems to be nothing of importaince in here");
     }
     jumpingJacks(){
-        console.log("You begin to do jumping jacks, you start to feel tired")
+        print("You begin to do jumping jacks, you start to feel tired")
+    }
+    sleep(){
+       print()
     }
 
 }
